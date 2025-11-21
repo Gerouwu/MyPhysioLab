@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+scikit-learn
+pandas
+matplotlib
+jupyter
+ipykernel
+ishneholterlib
+wfdb
+neurokit2
+biosppy
+pyEDFlib
+h5py
+tqdm
+pyyaml
+streamlit

@@ -1,0 +1,12 @@
+name: Pocket_PhysioLab
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pip
+  - numpy
+  - scipy
+  - astropy
+  - opencv
+  - pip:
+      # Additional pip-only packages are installed via requirements.txt
